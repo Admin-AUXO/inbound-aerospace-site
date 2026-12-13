@@ -10,7 +10,7 @@ web
 
 ## Stack
 
-Astro 5 static site, same playbook as `Github/samikshas-nest-inn` (sitemap, structured data, llms.txt, Markdown twins, noindex GitHub Pages preview). Chosen by Ajay on 12 Nov 2026.
+Astro 5 static site, same playbook as the `samikshas-nest-inn` repo (sitemap, structured data, llms.txt, Markdown twins, noindex GitHub Pages preview). Chosen by Ajay on 12 Nov 2026.
 
 ## Users
 

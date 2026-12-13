@@ -2,7 +2,7 @@
 
 A spec site that AUXO Data Labs built to pitch Inbound Aerospace (inboundaerospace.com), an IIT Madras-incubated company building a reusable lifting-body spacecraft for microgravity research. Inbound has not asked for it or approved it. Nothing here goes to Inbound until Vignesh approves.
 
-It follows the playbook of `Github/samikshas-nest-inn`: Astro 5, static, with a sitemap, structured data, `llms.txt` and Markdown copies of each page.
+It follows the playbook of the `samikshas-nest-inn` repo: Astro 5, static, with a sitemap, structured data, `llms.txt` and Markdown copies of each page.
 
 ## Run
 
